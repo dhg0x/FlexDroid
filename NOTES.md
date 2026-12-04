@@ -1,6 +1,12 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.19.0**
+**Novidades da 0.20.0**
+- Tema azul-marinho do Flex sempre, mesmo com o celular no modo claro
+- Lista de patches: nome do app em cima, patch embaixo, linha mais clara quando ligado
+- Editor de patch: "Adicionar units…" como primeira linha e nuvem no topo para publicar
+- Valores: seletor de cor (int) e de data (long)
+
+**0.19.0**
 - Editor de unit na ordem do Flex: nome da unit, classe alvo, método alvo, valor de retorno e um bloco por argumento
 - Cada unit pode ter um título próprio
 
