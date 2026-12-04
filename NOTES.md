@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.22.0**
+**Novidades da 0.23.0**
+- Comentários: escrever e responder abrem uma folha própria, com aviso de envio
+- Dash → Debug: "Processar apps" relê as classes de um app
+- Moderação: patches enviados mostram Aprovado, Rejeitado (com motivo) ou Aguardando moderação
+
+**0.22.0**
 - Em alta agora conta os downloads do dia
 - Dentro de um app da nuvem, a linha do relógio alterna entre mais baixados e mais recentes
 - Dash → Social: canal do FlexDroid no WhatsApp
