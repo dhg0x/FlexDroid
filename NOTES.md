@@ -1,6 +1,12 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.25.1**
+**Novidades da 0.26.0**
+- Perfil dos usuários: toque no nome do autor de um patch (ou na foto em um comentário) para ver foto, patches e downloads
+- Seguir: botão no perfil; a lista fica em Dash → Usuário → Seguindo
+- Notificação quando alguém que você segue publica um patch
+- Sem root: "reiniciar app" abre a tela do sistema para forçar a parada
+
+**0.25.1**
 - Deslize um patch para a esquerda para apagar (com confirmação), como no Flex
 - O autor aparece embaixo do nome do patch
 - "Adicionar units…" abre primeiro "Selecionar binário": classes do app ou bibliotecas nativas (.so)
