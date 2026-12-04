@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.18.0**
+**Novidades da 0.18.1**
+- Updates: a data aparecia um dia antes
+
+**0.18.0**
 - Aba Dash no lugar de Log e Ajustes, como no Flex: Social, Updates, Usuário, Ajustes e Debug
 - Updates mostra o que mudou em cada versão, com contagem de downloads
 
