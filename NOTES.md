@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.23.0**
+**Novidades da 0.24.0**
+- Navegador de classes → menu → "Bibliotecas nativas (.so)": lista as bibliotecas binárias do app e as funções que cada uma exporta (por enquanto só consulta)
+
+**0.23.0**
 - Comentários: escrever e responder abrem uma folha própria, com aviso de envio
 - Dash → Debug: "Processar apps" relê as classes de um app
 - Moderação: patches enviados mostram Aprovado, Rejeitado (com motivo) ou Aguardando moderação
