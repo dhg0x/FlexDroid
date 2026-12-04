@@ -1,6 +1,13 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.24.0**
+**Novidades da 0.25.1**
+- Deslize um patch para a esquerda para apagar (com confirmação), como no Flex
+- O autor aparece embaixo do nome do patch
+- "Adicionar units…" abre primeiro "Selecionar binário": classes do app ou bibliotecas nativas (.so)
+- Foto de perfil ao lado de cada comentário
+- Nuvem: patch enviado já vale como aprovado; some o "Aguardando moderação", só rejeição aparece
+
+**0.24.0**
 - Navegador de classes → menu → "Bibliotecas nativas (.so)": lista as bibliotecas binárias do app e as funções que cada uma exporta (por enquanto só consulta)
 
 **0.23.0**
