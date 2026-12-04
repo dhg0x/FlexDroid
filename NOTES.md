@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.16.1**
+**Novidades da 0.17.0**
+- Compartilhar um patch da nuvem manda um link que abre o patch no app
+- Comentários: responder, ponto positivo e negativo; toque no comentário para ver os botões
+- Ajustes: histórico de versões
+
+**0.16.1**
 - Comentários: só quem escreveu apaga o próprio comentário, e pode restaurar depois
 
 **0.16.0**
