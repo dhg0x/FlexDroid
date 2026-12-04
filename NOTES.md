@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.28.0**
+**Novidades da 0.30.0**
+- Temas: Dash → Ajustes → Tema (azul-marinho, preto AMOLED, grafite, roxo, verde, vinho)
+- Bibliotecas nativas (.so): toque em uma função para criar uma unit que a faz devolver um número (experimental; desligue e ligue o módulo no LSPosed depois de atualizar)
+- Nuvem: patch aprovado pelo moderador não some por denúncias; cada conta conta uma instalação por versão
+
+**0.28.0**
 - Bibliotecas nativas (.so): funções que implementam um método Java aparecem primeiro, marcadas, e abrem a classe para adicionar a unit
 
 **0.26.0**
