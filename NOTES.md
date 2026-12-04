@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.21.1**
+**Novidades da 0.22.0**
+- Em alta agora conta os downloads do dia
+- Dentro de um app da nuvem, a linha do relógio alterna entre mais baixados e mais recentes
+- Dash → Social: canal do FlexDroid no WhatsApp
+
+**0.21.1**
 - "+" no topo da aba Patches para criar um patch
 - Segure o ícone do app e arraste para mudar a ordem dos patches
 
