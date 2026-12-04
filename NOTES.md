@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.18.1**
+**Novidades da 0.19.0**
+- Editor de unit na ordem do Flex: nome da unit, classe alvo, método alvo, valor de retorno e um bloco por argumento
+- Cada unit pode ter um título próprio
+
+**0.18.1**
 - Updates: a data aparecia um dia antes
 
 **0.18.0**
