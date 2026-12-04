@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.21.0**
+**Novidades da 0.21.1**
+- "+" no topo da aba Patches para criar um patch
+- Segure o ícone do app e arraste para mudar a ordem dos patches
+
+**0.21.0**
 - Comentários: 👍/👎 com o seu voto destacado, dá para trocar ou retirar; respostas em vários níveis; todo comentário começa com 1 ponto
 - Dash → Usuário no formato do Flex: foto de perfil, nome, e-mail, trocar senha e patches enviados
 
