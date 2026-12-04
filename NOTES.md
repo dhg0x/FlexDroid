@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.20.0**
+**Novidades da 0.21.0**
+- Comentários: 👍/👎 com o seu voto destacado, dá para trocar ou retirar; respostas em vários níveis; todo comentário começa com 1 ponto
+- Dash → Usuário no formato do Flex: foto de perfil, nome, e-mail, trocar senha e patches enviados
+
+**0.20.0**
 - Tema azul-marinho do Flex sempre, mesmo com o celular no modo claro
 - Lista de patches: nome do app em cima, patch embaixo, linha mais clara quando ligado
 - Editor de patch: "Adicionar units…" como primeira linha e nuvem no topo para publicar
