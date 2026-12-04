@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.17.0**
+**Novidades da 0.18.0**
+- Aba Dash no lugar de Log e Ajustes, como no Flex: Social, Updates, Usuário, Ajustes e Debug
+- Updates mostra o que mudou em cada versão, com contagem de downloads
+
+**0.17.0**
 - Compartilhar um patch da nuvem manda um link que abre o patch no app
 - Comentários: responder, ponto positivo e negativo; toque no comentário para ver os botões
 - Ajustes: histórico de versões
