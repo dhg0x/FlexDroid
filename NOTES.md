@@ -1,6 +1,12 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.31.0**
+**Novidades da 0.33.0**
+- Premium: downloads de patch ilimitados (pagamento único, vitalício) — User → Premium
+- Pagamento por Pix: a pessoa paga, toca em "Já paguei" e o pedido chega direto no app; o dono ativa o Premium com um toque no painel de pagamentos
+- Limite diário continua 10/dia para contas grátis; Premium remove o limite
+- Tudo validado no servidor: o Premium e o dono são decididos pelas regras, não por um ajuste no app
+
+**0.31.0**
 - Dash → Debug: botão "Processar frameworks do app" além de "Processar apps" (lê também as bibliotecas que o app usa)
 - Editor: tocar no retorno/argumento abre "Editar substituição" com Tipo e Valor juntos, como no Flex
 - Nuvem: limite diário de download subiu de 5 para 10 por conta
