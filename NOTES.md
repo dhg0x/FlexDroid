@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.41.0**
+**Novidades da 0.42.0**
+- Abrir com: ao tocar no .json de um patch (WhatsApp, Telegram, gerenciador de arquivos), o FlexDroid aparece na lista "Abrir com" e importa o patch; ele entra desligado, para você conferir antes de ligar
+- Segurança: o FlexDroid não aplica mais patches em si mesmo, e patches contra o próprio FlexDroid não aparecem na nuvem
+
+**0.41.0**
 - Nuvem: o mesmo patch pode ser enviado para várias versões do app. Ao publicar um patch que já está na nuvem em outra versão, dá para "Adicionar versão" (fica ao lado da antiga) ou substituir
 - Na página do patch aparece "Versão do app … · N versões": toque para escolher a versão; a instalada no seu celular vem marcada
 - Nas listas, as versões do mesmo patch viram uma linha só, já abrindo na versão do app que você tem
