@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.37.1**
+**Novidades da 0.38.0**
+- Seletor de binário no estilo do Flex: faixas "Executável", "Bibliotecas embutidas" e "Bibliotecas do sistema"
+- Busca no estilo do Flex: faixa "Classes" e faixa "Métodos", com a classe em cima e o método embaixo
+
+**0.37.1**
 - Correção: units em classes do próprio Android (android.*, java.*) não aparecem mais como "não existe nesta versão do app"
 
 **0.37.0**
