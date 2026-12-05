@@ -1,7 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.35.0**
-- Correções internas e texto do limite diário de download ajustado para 10
+**Novidades da 0.36.0**
+- Nuvem: limite diário de download subiu de 10 para 100 patches por conta
+- Bibliotecas nativas: a lista agora termina com as bibliotecas do sistema (libc, libssl…), como o "System Libraries" do Flex
+- Funções nativas: além do valor de retorno, dá para trocar os primeiros argumentos (vazio = deixa passar) e deixar a função rodar com o resultado dela; até 64 funções ao mesmo tempo (experimental)
 
 **0.31.0**
 - Dash → Debug: botão "Processar frameworks do app" além de "Processar apps" (lê também as bibliotecas que o app usa)
