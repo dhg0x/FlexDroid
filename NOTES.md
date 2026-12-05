@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.40.1**
+**Novidades da 0.41.0**
+- Nuvem: o mesmo patch pode ser enviado para várias versões do app. Ao publicar um patch que já está na nuvem em outra versão, dá para "Adicionar versão" (fica ao lado da antiga) ou substituir
+- Na página do patch aparece "Versão do app … · N versões": toque para escolher a versão; a instalada no seu celular vem marcada
+- Nas listas, as versões do mesmo patch viram uma linha só, já abrindo na versão do app que você tem
+
+**0.40.1**
 - Correção: a unit ficava empurrada para o lado (cortada, com metade da linha vazia) quando a lista era redesenhada no meio de um deslize, por exemplo depois do ajuste automático de versão
 
 **0.40.0**
