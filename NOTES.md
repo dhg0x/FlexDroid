@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.39.0**
+**Novidades da 0.39.1**
+- Alerta "Este parâmetro não pode ser substituído" quando não há o que trocar, como no Flex
+
+**0.39.0**
 - Editar substituição no fluxo do Flex: "Tipo" mostra o tipo do valor e "Valor" abre "Escolher valor" (valor personalizado, null, pass-through por último)
 - "Escolher tipo" para retornos e argumentos que aceitam qualquer objeto: String, Number, Color ou Date
 
