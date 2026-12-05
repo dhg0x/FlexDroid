@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.30.0**
+**Novidades da 0.31.0**
+- Dash → Debug: botão "Processar frameworks do app" além de "Processar apps" (lê também as bibliotecas que o app usa)
+- Editor: tocar no retorno/argumento abre "Editar substituição" com Tipo e Valor juntos, como no Flex
+- Nuvem: limite diário de download subiu de 5 para 10 por conta
+
+**0.30.0**
 - Temas: Dash → Ajustes → Tema (azul-marinho, preto AMOLED, grafite, roxo, verde, vinho)
 - Bibliotecas nativas (.so): toque em uma função para criar uma unit que a faz devolver um número (experimental; desligue e ligue o módulo no LSPosed depois de atualizar)
 - Nuvem: patch aprovado pelo moderador não some por denúncias; cada conta conta uma instalação por versão
