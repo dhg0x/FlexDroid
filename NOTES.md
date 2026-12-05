@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.38.0**
+**Novidades da 0.39.0**
+- Editar substituição no fluxo do Flex: "Tipo" mostra o tipo do valor e "Valor" abre "Escolher valor" (valor personalizado, null, pass-through por último)
+- "Escolher tipo" para retornos e argumentos que aceitam qualquer objeto: String, Number, Color ou Date
+
+**0.38.0**
 - Seletor de binário no estilo do Flex: faixas "Executável", "Bibliotecas embutidas" e "Bibliotecas do sistema"
 - Busca no estilo do Flex: faixa "Classes" e faixa "Métodos", com a classe em cima e o método embaixo
 
