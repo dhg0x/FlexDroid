@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.39.1**
+**Novidades da 0.40.0**
+- Busca por tipo de retorno: escreva o tipo antes do nome, como "bool getUser", para ver só os métodos que devolvem aquele tipo (bool, int, long, float, double, void, string, object, list, map, set, array)
+
+**0.39.1**
 - Alerta "Este parâmetro não pode ser substituído" quando não há o que trocar, como no Flex
 
 **0.39.0**
