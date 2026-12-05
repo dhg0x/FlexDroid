@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.37.0**
+**Novidades da 0.37.1**
+- Correção: units em classes do próprio Android (android.*, java.*) não aparecem mais como "não existe nesta versão do app"
+
+**0.37.0**
 - Ajuste automático de versão: ao baixar um patch feito em outra versão do app, as units são apontadas sozinhas para os métodos da versão instalada (quando há um único método claramente igual); o mesmo acontece ao abrir um patch depois que o app atualizou
 - As units que não deram para achar com segurança continuam marcadas: toque nelas para escolher
 
