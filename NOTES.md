@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.36.0**
+**Novidades da 0.37.0**
+- Ajuste automático de versão: ao baixar um patch feito em outra versão do app, as units são apontadas sozinhas para os métodos da versão instalada (quando há um único método claramente igual); o mesmo acontece ao abrir um patch depois que o app atualizou
+- As units que não deram para achar com segurança continuam marcadas: toque nelas para escolher
+
+**0.36.0**
 - Nuvem: limite diário de download subiu de 10 para 100 patches por conta
 - Bibliotecas nativas: a lista agora termina com as bibliotecas do sistema (libc, libssl…), como o "System Libraries" do Flex
 - Funções nativas: além do valor de retorno, dá para trocar os primeiros argumentos (vazio = deixa passar) e deixar a função rodar com o resultado dela; até 64 funções ao mesmo tempo (experimental)
