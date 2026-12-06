@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.47.1**
+**Novidades da 0.48.0**
+- Aparência (Dash → Configurações): cor de destaque separada do tema (azul, laranja, roxo, verde, vermelho, rosa, amarelo, ciano, lima ou a do próprio tema), dois temas novos (Oceano e Café) e tamanho do texto (pequeno, normal, grande, maior)
+- Assistente IA → Menu → "Histórico": cada patch guarda todas as conversas; toque numa para continuar de onde parou. "Nova conversa" não apaga mais a anterior; "Apagar esta conversa" remove só a que está aberta
+- Assistente IA → Menu → "Perfil da IA": dê um nome à IA e diga como ela deve responder (passo a passo, direta, sempre em português…). Vale para todas as conversas
+
+**0.47.1**
 - Assistente IA só com modelos grátis: ficaram os provedores com plano gratuito (OpenRouter, Groq, Google Gemini, Cerebras, NVIDIA e Mistral); no OpenRouter só aparecem e só são aceitos os modelos grátis
 
 **0.47.0**
