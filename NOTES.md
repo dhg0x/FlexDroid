@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.45.3**
+**Novidades da 0.46.0**
+- Assistente IA (experimental): no editor de patch, menu ⋮ → "Assistente IA". Converse sobre o app: ele busca classes e métodos nas classes já processadas e propõe units; você toca em "Adicionar ao patch" nas que quiser
+- Funciona com a sua própria chave gratuita de OpenRouter, Groq ou Google Gemini (ou qualquer endereço compatível com OpenAI), em "Configurar"
+
+**0.45.3**
 - Tela inicial só em lista, no estilo do Flex: saiu o modo de grade com cartões e a opção dele nos Ajustes
 - Criar patch: saiu a escolha de cor, e o nome já vem como "<app> Patch" (ex.: "WhatsApp Patch"), para trocar depois se quiser
 
