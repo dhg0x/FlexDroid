@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.43.0**
+**Novidades da 0.44.0**
+- resources.arsc sem corte: a lista mostra todos os valores do app (antes parava em 1500)
+- Novos tipos: listas (array, um item por linha), plurais (um texto para qualquer quantidade) e imagens (drawable/mipmap trocadas por uma cor)
+- Mais caminhos cobertos: a troca agora pega também as leituras "brutas" que as bibliotecas usam (getValue/peekValue) e os tamanhos de layout
+
+**0.43.0**
 - Patch em resources.arsc: em "Adicionar units…" apareceu a faixa "Recursos" → resources.arsc, com os textos, flags (bool), números, cores e tamanhos do app; toque em um valor para trocar (experimental)
 - O arquivo do app não é alterado: o valor é trocado enquanto o app roda. Desligue e ligue o módulo no LSPosed depois de atualizar
 
