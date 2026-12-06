@@ -1,6 +1,12 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.50.0**
+**Novidades da 0.50.1**
+- Assistente IA: a lista de modelos agora diz o que é grátis e o que é pago. Seções "Grátis", "Grátis com limite" e "Pagos", cada modelo com a sua etiqueta, e no OpenRouter o preço por milhão de tokens
+- No topo da lista, uma frase explica o que a sua chave custa: plano grátis com limite diário, plataforma paga (gasta saldo) ou mista
+- Onde há os dois tipos, filtro "Todos / Grátis / Pagos"; ao escolher um modelo pago, o app avisa que ele gasta saldo
+- O Menu mostra ao lado do modelo em uso se ele é grátis ou pago
+
+**0.50.0**
 - Assistente IA com uma entrada só: cole a chave e pronto. O FlexDroid descobre de qual plataforma ela é e já mostra os modelos daquela chave para escolher
 - Plataformas: OpenRouter, Groq, Google Gemini, OpenAI, Anthropic, xAI, Mistral, DeepSeek, Cerebras, NVIDIA, Hugging Face, Together, Fireworks, Perplexity, GitHub Models, Moonshot, Z.AI, OpenCode Zen, Cohere, SambaNova, DeepInfra, Nebius, Hyperbolic, Novita, SiliconFlow, Alibaba, Venice e Chutes
 - Qualquer outra plataforma compatível: cole o endereço antes da chave (https://… chave)
