@@ -1,6 +1,13 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.46.0**
+**Novidades da 0.47.0**
+- Assistente IA → Menu → "Conectar provedor": OpenRouter, Groq, Google Gemini, Cerebras, NVIDIA, Mistral, OpenCode Zen, OpenAI, Anthropic, xAI, DeepSeek, Together, Fireworks, Moonshot, Z.AI ou um endereço seu. Cada um com a sua chave; dá para conectar vários e trocar
+- Escolha de modelo: a lista vem do próprio provedor, com os grátis primeiro, e dá para buscar ou digitar
+- O assistente agora também propõe units de resources.arsc, de funções nativas e com script, e enxerga as units que o patch já tem
+- A conversa fica salva por patch ("Nova conversa" no Menu para recomeçar)
+- Mais tolerante a falhas: tenta de novo quando o provedor está ocupado e avisa quando o modelo não sabe usar ferramentas
+
+**0.46.0**
 - Assistente IA (experimental): no editor de patch, menu ⋮ → "Assistente IA". Converse sobre o app: ele busca classes e métodos nas classes já processadas e propõe units; você toca em "Adicionar ao patch" nas que quiser
 - Funciona com a sua própria chave gratuita de OpenRouter, Groq ou Google Gemini (ou qualquer endereço compatível com OpenAI), em "Configurar"
 
