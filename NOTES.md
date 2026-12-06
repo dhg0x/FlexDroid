@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.45.0**
+**Novidades da 0.45.1**
+- Correção: em apps que apagam o nome dos recursos (como o WhatsApp, onde tudo aparecia como "(name removed)"), a unit não trocava nada. Agora esses recursos aparecem pelo número (0x7f…) e a troca funciona. Units antigas com "(name removed)" precisam ser apagadas e criadas de novo
+
+**0.45.0**
 - resources.arsc: agora entram também layouts, menus, animações, xml, estilos, fontes e arquivos raw
 - Apontar para outro recurso do app: digite @tipo/nome (ex.: @layout/outro, @drawable/outro, @string/outro) e o app passa a usar aquele no lugar
 - Trocar por arquivo: em imagens (drawable/mipmap), fontes e raw, "Escolher arquivo…" coloca um arquivo seu no lugar (até 256 KB)
