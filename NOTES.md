@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.49.0**
+**Novidades da 0.50.0**
+- Assistente IA com uma entrada só: cole a chave e pronto. O FlexDroid descobre de qual plataforma ela é e já mostra os modelos daquela chave para escolher
+- Plataformas: OpenRouter, Groq, Google Gemini, OpenAI, Anthropic, xAI, Mistral, DeepSeek, Cerebras, NVIDIA, Hugging Face, Together, Fireworks, Perplexity, GitHub Models, Moonshot, Z.AI, OpenCode Zen, Cohere, SambaNova, DeepInfra, Nebius, Hyperbolic, Novita, SiliconFlow, Alibaba, Venice e Chutes
+- Qualquer outra plataforma compatível: cole o endereço antes da chave (https://… chave)
+
+**0.49.0**
 - Assistente IA: botão "＋" para mandar fotos (até 3 por mensagem), por exemplo um print da tela do app que você quer mudar. Precisa de um modelo que enxerga imagens (os Gemini enxergam)
 - Botão "Parar" enquanto a IA trabalha
 - Menu → "Refazer última resposta" e "Compartilhar conversa"
