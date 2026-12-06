@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.42.1**
+**Novidades da 0.43.0**
+- Patch em resources.arsc: em "Adicionar units…" apareceu a faixa "Recursos" → resources.arsc, com os textos, flags (bool), números, cores e tamanhos do app; toque em um valor para trocar (experimental)
+- O arquivo do app não é alterado: o valor é trocado enquanto o app roda. Desligue e ligue o módulo no LSPosed depois de atualizar
+
+**0.42.1**
 - Units: puxar a unit para a esquerda mostra a faixa vermelha "Apagar", igual à lista de patches e ao Flex
 
 **0.42.0**
