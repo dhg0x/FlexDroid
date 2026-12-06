@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.47.0**
+**Novidades da 0.47.1**
+- Assistente IA só com modelos grátis: ficaram os provedores com plano gratuito (OpenRouter, Groq, Google Gemini, Cerebras, NVIDIA e Mistral); no OpenRouter só aparecem e só são aceitos os modelos grátis
+
+**0.47.0**
 - Assistente IA → Menu → "Conectar provedor": OpenRouter, Groq, Google Gemini, Cerebras, NVIDIA, Mistral, OpenCode Zen, OpenAI, Anthropic, xAI, DeepSeek, Together, Fireworks, Moonshot, Z.AI ou um endereço seu. Cada um com a sua chave; dá para conectar vários e trocar
 - Escolha de modelo: a lista vem do próprio provedor, com os grátis primeiro, e dá para buscar ou digitar
 - O assistente agora também propõe units de resources.arsc, de funções nativas e com script, e enxerga as units que o patch já tem
