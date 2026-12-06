@@ -1,6 +1,10 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.45.1**
+**Novidades da 0.45.3**
+- Tela inicial só em lista, no estilo do Flex: saiu o modo de grade com cartões e a opção dele nos Ajustes
+- Criar patch: saiu a escolha de cor, e o nome já vem como "<app> Patch" (ex.: "WhatsApp Patch"), para trocar depois se quiser
+
+**0.45.1**
 - Correção: em apps que apagam o nome dos recursos (como o WhatsApp, onde tudo aparecia como "(name removed)"), a unit não trocava nada. Agora esses recursos aparecem pelo número (0x7f…) e a troca funciona. Units antigas com "(name removed)" precisam ser apagadas e criadas de novo
 
 **0.45.0**
