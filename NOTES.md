@@ -1,6 +1,12 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.48.1**
+**Novidades da 0.49.0**
+- Assistente IA: botão "＋" para mandar fotos (até 3 por mensagem), por exemplo um print da tela do app que você quer mudar. Precisa de um modelo que enxerga imagens (os Gemini enxergam)
+- Botão "Parar" enquanto a IA trabalha
+- Menu → "Refazer última resposta" e "Compartilhar conversa"
+- Conversa nova começa com sugestões prontas (premium, anúncios, explicar o patch, verificações de root): toque para enviar
+
+**0.48.1**
 - Patches de resources.arsc pegam na hora: o app aberto percebe a mudança em menos de meio segundo (antes até 2 s) e redesenha a tela sozinho, sem precisar sair e voltar
 - Menos peso no app com patch de resource: cada leitura de resource agora custa uma consulta só
 - Lista do resources.arsc abre muito mais rápido e, da segunda vez em diante, na hora (fica guardada até o app ser atualizado)
