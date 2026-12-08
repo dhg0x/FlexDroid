@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.51.1**
+**Novidades da 0.51.2**
+- Aba Log: botão "Copiar" ao lado de "Limpar" copia o log inteiro; segurando o botão, o log é enviado como texto para outro app
+
+**0.51.1**
 - Native: bibliotecas muito grandes (como a libil2cpp.so dos jogos Unity) e bibliotecas sem cabeçalhos de seção agora mostram as funções exportadas, em vez de "0 functions"
 
 **0.51.0**
