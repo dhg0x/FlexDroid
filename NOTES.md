@@ -1,6 +1,9 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.51.0**
+**Novidades da 0.51.1**
+- Native: bibliotecas muito grandes (como a libil2cpp.so dos jogos Unity) e bibliotecas sem cabeçalhos de seção agora mostram as funções exportadas, em vez de "0 functions"
+
+**0.51.0**
 - Saber se o patch pegou: cada unit que agiu no app mostra "disparou N×" na tela do patch, e a aba Log lista os disparos (precisa de root para ler o log)
 - Desfazer: deslizar uma unit apaga na hora e aparece "Desfazer" embaixo por alguns segundos
 - Backup de tudo: um arquivo só com os patches, a aparência, as configurações e o perfil da IA (a chave da IA fica de fora). "Importar" restaura
