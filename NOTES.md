@@ -1,6 +1,14 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.50.1**
+**Novidades da 0.51.0**
+- Saber se o patch pegou: cada unit que agiu no app mostra "disparou N×" na tela do patch, e a aba Log lista os disparos (precisa de root para ler o log)
+- Desfazer: deslizar uma unit apaga na hora e aparece "Desfazer" embaixo por alguns segundos
+- Backup de tudo: um arquivo só com os patches, a aparência, as configurações e o perfil da IA (a chave da IA fica de fora). "Importar" restaura
+- Native: funções C++ aparecem com o nome legível (Player::getCoins() em vez de _ZN6Player8getCoinsEv), e a busca acha pelos dois
+- Assistente IA: a resposta aparece aos poucos, enquanto é escrita
+- Assistente IA: botão "Adicionar e testar" na unit proposta, que adiciona, liga o patch e reabre o app
+
+**0.50.1**
 - Assistente IA: a lista de modelos agora diz o que é grátis e o que é pago. Seções "Grátis", "Grátis com limite" e "Pagos", cada modelo com a sua etiqueta, e no OpenRouter o preço por milhão de tokens
 - No topo da lista, uma frase explica o que a sua chave custa: plano grátis com limite diário, plataforma paga (gasta saldo) ou mista
 - Onde há os dois tipos, filtro "Todos / Grátis / Pagos"; ao escolher um modelo pago, o app avisa que ele gasta saldo
