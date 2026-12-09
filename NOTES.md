@@ -1,6 +1,11 @@
 Requer root e LSPosed. / Requires root and LSPosed.
 
-**Novidades da 0.51.2**
+**Novidades da 0.52.0**
+- resources.arsc: agora dá para colocar um arquivo .xml no lugar de um recurso. Em drawable e mipmap o "Escolher arquivo…" aceita imagem ou .xml (shape, selector, vector, layer-list…); layout, menu, anim, animator e xml também aceitam um .xml
+- O .xml pode ser escrito normalmente (texto): o FlexDroid converte para o formato do Android e avisa na hora se ele cita um recurso que o app não tem. Também aceita o .xml já compilado, tirado de um APK
+- Limite: num .xml escrito, palavras de atributos menos comuns podem não ser reconhecidas; nesse caso use o número ou o .xml compilado
+
+**0.51.2**
 - Aba Log: botão "Copiar" ao lado de "Limpar" copia o log inteiro; segurando o botão, o log é enviado como texto para outro app
 
 **0.51.1**
